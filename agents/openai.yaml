@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术打假"
+  short_description: "逐篇核实定稿、复算数据、核对图像并检验作者可能的反驳，给出证据与结论"
+  default_prompt: "请用 $paper-audit 全面审查这篇论文或这个目录，逐篇给出可复核的证据、最强反驳、对核心结论的影响和调查总结。"
